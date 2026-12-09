@@ -67,7 +67,7 @@
     "sharp",
     "unrs-resolver"
   ],
-  "packageManager": "bun@1.4.4",
+  "packageManager": "bun@1.4.5",
   "prettier": {
     "endOfLine": "lf",
     "semi": true,
